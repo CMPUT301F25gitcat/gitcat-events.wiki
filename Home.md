@@ -5,5 +5,6 @@ Members:
 |CCID     | Github Username |
 |---------| ----------------|
 |fsoehn   | fsoehn          |
+|momooreo | sandysundae     |
 
 
