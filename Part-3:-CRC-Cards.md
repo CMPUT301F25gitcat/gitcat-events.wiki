@@ -64,3 +64,46 @@
 | Generate and assign a QRCode for an Event | `Event`, `QRCode` |
 
 
+---
+
+## LotteryController
+**Description:** This class handles the core business logic of the lottery.
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Get the waiting list for a specific `Event` | `Event`, `FirebaseManager` |
+| Randomly select N entrants from the waiting list ("Run Raffle") | `Event`, `Profile` |
+| Notify selected entrants (winners) | `NotificationController` |
+| Notify non-selected entrants (losers) | `NotificationController` |
+| Handle an entrant accepting an invitation ("Sign Up") | `Event`, `Profile`, `FirebaseManager` |
+| Handle an entrant declining an invitation ("Decline") | `Event`, `Profile`, `FirebaseManager` |
+| Draw a replacement entrant from waiting list (to "Fill Gaps") | `Event`, `Profile`, `NotificationController` |
+| Handle an accepted entrant withdrawing from event | `Event`, `Profile`, `FirebaseManager` |
+
+---
+
+## FirebaseManager
+**Description:** This class is responsible for all direct communication with the Firebase backend (Firestore database and Storage). 
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Save a record (like an Event or Profile) to Firestore | `Event`, `Profile` |
+| Load a specific record from Firestore by its ID |  |
+| Load a list of records from Firestore | |
+| Update a record in Firestore |  |
+| Delete a record from Firestore | `Event`, `Profile` |
+| Upload a file to Firebase Storage | |
+| Get a file's download URL from Firebase Storage | |
+
+
+---
+
+## NotificationController
+**Description:** This class manages sending push notifications or other alerts to users. It is called by other controllers (like `LotteryController`) after an action is completed.
+
+| Responsibilities | Collaborators |
+| :--- | :--- |
+| Send a notification to a specific Profile | `Profile` |
+| Send a notification to a list of Profiles | `Profile` |
+| Send a notification to all entrants on an Event's waiting list | `Event`, `Profile` |
+| Log notifications sent (for Admin review) | `FirebaseManager` |
