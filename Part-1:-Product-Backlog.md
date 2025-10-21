@@ -43,7 +43,7 @@ Define story points from a scale of 1 to 5, where 1 is easiest to implement and 
 |US 03.01.01|As an administrator, I want to be able to remove events.|High|3|
 |US 03.02.01|As an administrator, I want to be able to remove profiles.|High|2|
 |US 03.03.01|As an administrator, I want to be able to remove images.|High|2|
-|US 03.04.01|As an administrator, I want to be able to browse events.|High|2|
+|US 03.04.01|As an administrator, I want to be able to browse events based on the name of the event.|High|2|
 |US 03.05.01|As an administrator, I want to be able to browse profiles.|High|2|
 |US 03.06.01|As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.|Medium|2|
 |US 03.07.01|As an administrator I want to remove organizers that violate app policy.|Medium|2|
