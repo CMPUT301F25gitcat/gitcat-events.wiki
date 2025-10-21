@@ -1,4 +1,6 @@
 Define story points from a scale of 1 to 5, where 1 is easiest to implement and 5 is hardest.
+
+find our project board [here!](https://github.com/orgs/CMPUT301F25gitcat/projects/1/views/1) 
 ---
 | User Story | User Story Description | Risk Level | Story Points |
 | :--- | :--- | :--- | :--- |
