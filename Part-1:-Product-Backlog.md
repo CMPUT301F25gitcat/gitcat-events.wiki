@@ -13,7 +13,6 @@ Define story points from a scale of 1 to 5, where 1 is easiest to implement and 
 |US 01.04.01|As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)|High|2|
 |US 01.04.02|As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)|High|2|
 |US 01.04.03|As an entrant I want to opt out of receiving notifications from organizers and admins|Medium|1|
-
 |US 01.05.01|As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.|High|3|
 |US 01.05.02|As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.|High|1|
 |US 01.05.03|As an entrant I want to be able to decline an invitation when chosen to participate in an event.|High|1|
@@ -25,10 +24,8 @@ Define story points from a scale of 1 to 5, where 1 is easiest to implement and 
 |US 02.01.01|As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.|High|5|
 |US 02.01.04|As an organizer, I want to set a registration period.|High|1|
 |US 02.02.01|As an organizer I want to view the list of entrants who joined my event waiting list|High|1|   
-
 |US 02.02.02|As an organizer I want to see on a map where entrants joined my event waiting list from.|Medium|4|
 |US 02.02.03|As an organizer I want to enable or disable the geolocation requirement for my event.|Medium|1|
-
 |US 02.03.01|As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.|Medium|2|
 |US 02.04.01|As an organizer I want to upload an event poster to the event details page to provide visual information to entrants.|High|2|
 |US 02.04.02|As an organizer I want to update an event poster to provide visual information to entrants.|High|2|
