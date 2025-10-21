@@ -18,6 +18,7 @@
 |US 01.05.04|As an entrant, I want to know how many total entrants are on the waiting list for an event.||| 
 |US 01.05.05|As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process.|||
 |US 01.06.01|As an entrant I want to view event details within the app by scanning the promotional QR code.|||
+|US 01.06.02|As an entrant I want to be able to be sign up for an event by from the event details.|||
 |US 01.07.01|As an entrant, I want to be identified by my device, so that I don't have to use a username and password.|||
 |US 02.01.01|As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.|||
 |US 02.01.04|As an organizer, I want to set a registration period.|||
