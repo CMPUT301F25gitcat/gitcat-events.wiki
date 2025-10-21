@@ -1,3 +1,4 @@
+Define story points from a scale of 1 to 10, where 1 is easiest to implement and 10 is hardest.
 ---
 | User Story | User Story Description | Risk Level | Story Points |
 | :--- | :--- | :--- | :--- |
