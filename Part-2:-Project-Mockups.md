@@ -1,5 +1,6 @@
 # Story Board Screen Descriptions
-<img width="2769" alt="Group 130" src="https://github.com/user-attachments/assets/59249555-7008-494b-83f9-22bbdb8684e1" />
+<img width="3192" alt="Group 134" src="https://github.com/user-attachments/assets/8c33c28a-9e7a-4174-9f60-e8a664f9d1a2" />
+
 
 # Story Board Use Case Flows:
-<img width="4092" alt="Group 130 (1)" src="https://github.com/user-attachments/assets/781495b4-4311-45b3-b774-f06730b6d9af" />
+<img width="4092" alt="Group 133" src="https://github.com/user-attachments/assets/a4388b42-d152-4d29-b789-6e062bba3ada" />
